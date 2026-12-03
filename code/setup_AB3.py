@@ -5,7 +5,7 @@ def checkA(gesamtnote):
     if gesamtnote == 1/4 * 3.0 + 1/4 * 2.0 + 0.4 * 2.0 + 0.1 * 1.0:
         output.printSuccess("Deine Antwort ist korrekt! Das von dir berechnete Ergebnis ist " + str(round(gesamtnote, 2)))
     elif gesamtnote == (3.0 + 2.0 + 2.0 + 1.0) / 4:
-        output.printError("Deine Antwort ist noch nicht korrekt. Überprüfe, ob die Noten der Tests tatsächlich weniger stark in die Gesamtnote einfliesen, wie die Noten Klassenarbeiten.")
+        output.printError("Deine Antwort ist noch nicht korrekt. Überprüfe, ob die Noten der Tests tatsächlich weniger stark in die Gesamtnote einfliesen, als die Noten der Klassenarbeiten.")
     else:
         output.printError(f"Deine Antwort ist noch nicht korrekt. Das von dir berechnete Ergebnis ist {round(gesamtnote, 2)}.")
 
